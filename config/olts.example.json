@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 1,
+    "Name": "OLT_ZTE_C300_POP_01",
+    "Host": "192.0.2.11",
+    "Port": 22,
+    "Protocol": "SSH",
+    "User": "noc_admin",
+    "ProtectedPass": "",
+    "HostKey": "",
+    "InBandAuth": false,
+    "Url": "",
+    "Note": "ZTE C300/C320 GPON OLT (Region A)",
+    "Group": "REGION_A"
+  },
+  {
+    "Id": 2,
+    "Name": "OLT_ZTE_TITAN_POP_02",
+    "Host": "192.0.2.12",
+    "Port": 23,
+    "Protocol": "TELNET",
+    "User": "noc_admin",
+    "ProtectedPass": "",
+    "HostKey": "",
+    "InBandAuth": false,
+    "Url": "",
+    "Note": "ZTE C600/TITAN GPON OLT (Region A)",
+    "Group": "REGION_A"
+  },
+  {
+    "Id": 3,
+    "Name": "OLT_SOFTEL_POP_03",
+    "Host": "192.0.2.13",
+    "Port": 22,
+    "Protocol": "SSH",
+    "User": "noc_admin",
+    "ProtectedPass": "",
+    "HostKey": "",
+    "InBandAuth": true,
+    "Url": "",
+    "Note": "Softel GCOM OLT with in-band authentication",
+    "Group": "REGION_B"
+  },
+  {
+    "Id": 4,
+    "Name": "OLT_WEB_PORTAL_04",
+    "Host": "192.0.2.14",
+    "Port": 443,
+    "Protocol": "WEB",
+    "User": "noc_admin",
+    "ProtectedPass": "",
+    "HostKey": "",
+    "InBandAuth": false,
+    "Url": "https://192.0.2.14/",
+    "Note": "Web-managed GPON OLT",
+    "Group": "REGION_B"
+  }
+]

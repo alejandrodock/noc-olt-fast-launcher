@@ -1,0 +1,12 @@
+# Local operator inventory & credentials (NEVER commit)
+config/olts.json
+accesos_directos/
+
+# Compiled binaries
+bin/
+*.exe
+*.pdb
+
+# OS / IDE
+.DS_Store
+Thumbs.db
